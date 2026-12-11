@@ -399,7 +399,7 @@ footer a { color: var(--cyan); text-decoration: none; }
 <nav>
   <div class="logo">INSTALL<span>SMART</span><span class="dot">.</span><span>AI</span></div>
   <div class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></div>
-  <ul class="nav-links">
+  <ul class="nav-links" onclick="if(event.target.closest('a'))this.classList.remove('open')">
     <li><a href="#how-we-work">How It Works</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#about">About</a></li>
