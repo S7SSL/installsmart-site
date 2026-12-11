@@ -1,4 +1,4 @@
-# LinkedIn Post — "10 ways AI is saving London SMEs £50k+ a year"
+# LinkedIn Post · "10 ways AI is saving London SMEs £50k+ a year"
 
 ## POST COPY
 
@@ -34,7 +34,7 @@ No more "can you send me the notes from that call?"
 
 ✅ Social content
 ↳ AI repurposes one piece of content into 10 formats across platforms.
-LinkedIn post, email, tweet, short-form video script — done.
+LinkedIn post, email, tweet, short-form video script, done.
 
 ✅ Compliance checks
 ↳ AI reads contracts, flags non-standard clauses, summarises risk.

@@ -8,10 +8,10 @@ No templates. No drag-and-drop. No Squarespace. Just a prompt and a finished pro
 
 ## The 4-Tool Stack
 
-1. **Claude Code** — writes entire website, file by file, from a single prompt
-2. **Framer Motion** — real animations (page transitions, hover effects, scroll reveals)
-3. **UI/UX Pro Max** — design skill giving Claude access to 50+ styles, 161 colour palettes, 57 font pairings (prevents generic AI output)
-4. **21st.dev Magic** — library of 100+ polished React components (production-quality building blocks)
+1. **Claude Code**: writes entire website, file by file, from a single prompt
+2. **Framer Motion**: real animations (page transitions, hover effects, scroll reveals)
+3. **UI/UX Pro Max**: design skill giving Claude access to 50+ styles, 161 colour palettes, 57 font pairings (prevents generic AI output)
+4. **21st.dev Magic**: library of 100+ polished React components (production-quality building blocks)
 
 ## Setup (5 mins, zero coding)
 
@@ -26,7 +26,7 @@ Then in Claude Code:
 /website-builder-setup
 ```
 
-Claude installs all three tools step by step, checks what's installed, and sets everything up.
+Claude installs all three tools step by step, checks what's installed and sets everything up.
 
 ## How It Works in Practice
 - Open terminal
@@ -42,5 +42,5 @@ Claude installs all three tools step by step, checks what's installed, and sets 
 
 ## Notes
 - People rebuilding entire Framer sites in a single day with this workflow
-- Not for developers — for business owners
+- Not for developers, for business owners
 - The barrier is belief, not technical skill

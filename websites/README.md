@@ -1,12 +1,12 @@
 # AI-Ready Website Service
 
-**Schema markup, structured content, and monthly maintenance to make your website visible to AI-generated search results.**
+**Schema markup, structured content and monthly maintenance to make your website visible to AI-generated search results.**
 
 ## Files
 
-- **index.html** — Main landing page with pricing, T&Cs modal, and discount code input
-- **terms.html** — Full Terms & Conditions page
-- **admin/index.html** — BDM partner dashboard for generating and managing discount codes
+- **index.html**: Main landing page with pricing, T&Cs modal and discount code input
+- **terms.html**: Full Terms & Conditions page
+- **admin/index.html**: BDM partner dashboard for generating and managing discount codes
 
 ## How It Works
 
