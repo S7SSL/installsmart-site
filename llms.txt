@@ -14,6 +14,9 @@
 
 ## Products
 - [NFC Tap Cards](https://nfc.installsmart.ai/): matt black NFC cards coded to open a Google review page, Instagram or TikTok with one tap; £25 plus £3.95 Royal Mail Signed For delivery in the UK
+- [ClearLegacy](https://www.clearlegacy.co.uk/): online Will-writing and Lasting Powers of Attorney for England and Wales, with a Northern Ireland site at https://ni.clearlegacy.co.uk/
+- [BrandRegister](https://brandregister.co.uk/): online UK trade mark filing with two-stage payment, start for £199 and pay the balance after the examiner's report
+- [Shiftbond](https://shiftbond.co.uk/): UK locum booking platform with pay held in escrow on every shift, launching in community pharmacy in 2027, early list open
 
 ## Guides
 - [What can AI do for a UK small business?](https://installsmart.ai/blog/what-can-ai-do-for-small-business)
